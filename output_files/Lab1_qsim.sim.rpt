@@ -1,0 +1,571 @@
+Simulator report for Lab1_qsim
+Wed Feb 11 12:41:30 2026
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Simulator Summary
+  3. Simulator Settings
+  4. Simulation Waveforms
+  5. Coverage Summary
+  6. Complete 1/0-Value Coverage
+  7. Missing 1-Value Coverage
+  8. Missing 0-Value Coverage
+  9. Simulator INI Usage
+ 10. Simulator Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------+
+; Simulator Summary                          ;
++-----------------------------+--------------+
+; Type                        ; Value        ;
++-----------------------------+--------------+
+; Simulation Start Time       ; 0 ps         ;
+; Simulation End Time         ; 1.0 us       ;
+; Simulation Netlist Size     ; 221 nodes    ;
+; Simulation Coverage         ;       0.49 % ;
+; Total Number of Transitions ; 54           ;
+; Simulation Breakpoints      ; 0            ;
+; Family                      ; Cyclone III  ;
++-----------------------------+--------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------+
+; Simulator Settings                                                                                                                   ;
++--------------------------------------------------------------------------------------------+-------------------------+---------------+
+; Option                                                                                     ; Setting                 ; Default Value ;
++--------------------------------------------------------------------------------------------+-------------------------+---------------+
+; Simulation mode                                                                            ; Functional              ; Timing        ;
+; Start time                                                                                 ; 0 ns                    ; 0 ns          ;
+; Simulation results format                                                                  ; VWF                     ;               ;
+; Vector input source                                                                        ; H:/ceg3156/Waveform.vwf ;               ;
+; Add pins automatically to simulation output waveforms                                      ; On                      ; On            ;
+; Check outputs                                                                              ; Off                     ; Off           ;
+; Report simulation coverage                                                                 ; On                      ; On            ;
+; Display complete 1/0 value coverage report                                                 ; On                      ; On            ;
+; Display missing 1-value coverage report                                                    ; On                      ; On            ;
+; Display missing 0-value coverage report                                                    ; On                      ; On            ;
+; Detect setup and hold time violations                                                      ; Off                     ; Off           ;
+; Detect glitches                                                                            ; Off                     ; Off           ;
+; Disable timing delays in Timing Simulation                                                 ; Off                     ; Off           ;
+; Generate Signal Activity File                                                              ; Off                     ; Off           ;
+; Generate VCD File for PowerPlay Power Analyzer                                             ; Off                     ; Off           ;
+; Group bus channels in simulation results                                                   ; Off                     ; Off           ;
+; Preserve fewer signal transitions to reduce memory requirements                            ; On                      ; On            ;
+; Trigger vector comparison with the specified mode                                          ; INPUT_EDGE              ; INPUT_EDGE    ;
+; Disable setup and hold time violations detection in input registers of bi-directional pins ; Off                     ; Off           ;
+; Overwrite Waveform Inputs With Simulation Outputs                                          ; Off                     ;               ;
+; Perform Glitch Filtering in Timing Simulation                                              ; Auto                    ; Auto          ;
+; Interconnect Delay Model Type                                                              ; Transport               ; Transport     ;
+; Cell Delay Model Type                                                                      ; Transport               ; Transport     ;
++--------------------------------------------------------------------------------------------+-------------------------+---------------+
+
+
++----------------------+
+; Simulation Waveforms ;
++----------------------+
+Waveform report data cannot be output to ASCII.
+Please use Quartus II 64-Bit to view the waveform report data.
+
+
++--------------------------------------------------------------------+
+; Coverage Summary                                                   ;
++-----------------------------------------------------+--------------+
+; Type                                                ; Value        ;
++-----------------------------------------------------+--------------+
+; Total coverage as a percentage                      ;       0.49 % ;
+; Total nodes checked                                 ; 221          ;
+; Total output ports checked                          ; 205          ;
+; Total output ports with complete 1/0-value coverage ; 1            ;
+; Total output ports with no 1/0-value coverage       ; 202          ;
+; Total output ports with no 1-value coverage         ; 202          ;
+; Total output ports with no 0-value coverage         ; 204          ;
++-----------------------------------------------------+--------------+
+
+
+The following table displays output ports that toggle between 1 and 0 during simulation.
++----------------------------------------------------+
+; Complete 1/0-Value Coverage                        ;
++--------------+------------------+------------------+
+; Node Name    ; Output Port Name ; Output Port Type ;
++--------------+------------------+------------------+
+; |Lab1|GClock ; |Lab1|GClock     ; out              ;
++--------------+------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 1 during simulation.
++--------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 1-Value Coverage                                                                                                                   ;
++------------------------------------------------------------+------------------------------------------------------------+------------------+
+; Node Name                                                  ; Output Port Name                                           ; Output Port Type ;
++------------------------------------------------------------+------------------------------------------------------------+------------------+
+; |Lab1|SignOut                                              ; |Lab1|SignOut                                              ; pin_out          ;
+; |Lab1|Overflow                                             ; |Lab1|Overflow                                             ; pin_out          ;
+; |Lab1|ExponentOut[6]                                       ; |Lab1|ExponentOut[6]                                       ; pin_out          ;
+; |Lab1|ExponentOut[5]                                       ; |Lab1|ExponentOut[5]                                       ; pin_out          ;
+; |Lab1|ExponentOut[4]                                       ; |Lab1|ExponentOut[4]                                       ; pin_out          ;
+; |Lab1|ExponentOut[3]                                       ; |Lab1|ExponentOut[3]                                       ; pin_out          ;
+; |Lab1|ExponentOut[2]                                       ; |Lab1|ExponentOut[2]                                       ; pin_out          ;
+; |Lab1|ExponentOut[1]                                       ; |Lab1|ExponentOut[1]                                       ; pin_out          ;
+; |Lab1|ExponentOut[0]                                       ; |Lab1|ExponentOut[0]                                       ; pin_out          ;
+; |Lab1|MantissaA[7]                                         ; |Lab1|MantissaA[7]                                         ; out              ;
+; |Lab1|MantissaA[6]                                         ; |Lab1|MantissaA[6]                                         ; out              ;
+; |Lab1|MantissaA[5]                                         ; |Lab1|MantissaA[5]                                         ; out              ;
+; |Lab1|MantissaA[4]                                         ; |Lab1|MantissaA[4]                                         ; out              ;
+; |Lab1|MantissaA[3]                                         ; |Lab1|MantissaA[3]                                         ; out              ;
+; |Lab1|MantissaA[2]                                         ; |Lab1|MantissaA[2]                                         ; out              ;
+; |Lab1|MantissaA[1]                                         ; |Lab1|MantissaA[1]                                         ; out              ;
+; |Lab1|MantissaA[0]                                         ; |Lab1|MantissaA[0]                                         ; out              ;
+; |Lab1|MantissaB[7]                                         ; |Lab1|MantissaB[7]                                         ; out              ;
+; |Lab1|MantissaB[6]                                         ; |Lab1|MantissaB[6]                                         ; out              ;
+; |Lab1|MantissaB[5]                                         ; |Lab1|MantissaB[5]                                         ; out              ;
+; |Lab1|MantissaB[4]                                         ; |Lab1|MantissaB[4]                                         ; out              ;
+; |Lab1|MantissaB[3]                                         ; |Lab1|MantissaB[3]                                         ; out              ;
+; |Lab1|MantissaB[2]                                         ; |Lab1|MantissaB[2]                                         ; out              ;
+; |Lab1|MantissaB[1]                                         ; |Lab1|MantissaB[1]                                         ; out              ;
+; |Lab1|MantissaB[0]                                         ; |Lab1|MantissaB[0]                                         ; out              ;
+; |Lab1|MantissaOut[7]                                       ; |Lab1|MantissaOut[7]                                       ; pin_out          ;
+; |Lab1|MantissaOut[6]                                       ; |Lab1|MantissaOut[6]                                       ; pin_out          ;
+; |Lab1|MantissaOut[5]                                       ; |Lab1|MantissaOut[5]                                       ; pin_out          ;
+; |Lab1|MantissaOut[4]                                       ; |Lab1|MantissaOut[4]                                       ; pin_out          ;
+; |Lab1|MantissaOut[3]                                       ; |Lab1|MantissaOut[3]                                       ; pin_out          ;
+; |Lab1|MantissaOut[2]                                       ; |Lab1|MantissaOut[2]                                       ; pin_out          ;
+; |Lab1|MantissaOut[1]                                       ; |Lab1|MantissaOut[1]                                       ; pin_out          ;
+; |Lab1|MantissaOut[0]                                       ; |Lab1|MantissaOut[0]                                       ; pin_out          ;
+; |Lab1|inst31                                               ; |Lab1|inst31                                               ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit7|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit7|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit7|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit7|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Cout~0          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Cout~0          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Cout~1          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Cout            ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Cout            ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Cout~0          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Cout~0          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Cout~1          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Cout            ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Cout            ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Cout~0          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Cout~0          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Cout~1          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Cout            ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Cout            ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Cout~0          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Cout~0          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Cout~1          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Cout            ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Cout            ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Cout~0          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Cout~0          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Cout~1          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Cout            ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Cout            ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Cout~0          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Cout~0          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Cout~1          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Cout            ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Cout            ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit0|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit0|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit0|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit0|Cout~1          ; out0             ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d7|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d7|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d6|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d6|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d5|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d5|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d4|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d4|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d3|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d3|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d2|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d2|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d1|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d1|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d0|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d0|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m7|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m7|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m7|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m7|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m7|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m7|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m6|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m6|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m6|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m6|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m6|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m6|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m5|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m5|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m5|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m5|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m5|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m5|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m4|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m4|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m4|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m4|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m4|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m4|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m3|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m3|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m3|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m3|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m3|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m3|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m2|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m2|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m2|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m2|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m2|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m2|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m1|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m1|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m1|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m1|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m1|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m1|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m0|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m0|y~0       ; out0             ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d7|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d7|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d6|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d6|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d5|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d5|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d4|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d4|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d3|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d3|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d2|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d2|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d1|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d1|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d0|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d0|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d7|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d7|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d6|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d6|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d5|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d5|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d4|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d4|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d3|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d3|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d2|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d2|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d1|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d1|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d0|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d0|int_q                     ; regout           ;
+; |Lab1|ControlPath:inst6|stateIn~9                          ; |Lab1|ControlPath:inst6|stateIn~9                          ; out0             ;
+; |Lab1|ControlPath:inst6|enARdFF_2:s10|int_q                ; |Lab1|ControlPath:inst6|enARdFF_2:s10|int_q                ; regout           ;
+; |Lab1|ESPL7counter:inst28|comb~8                           ; |Lab1|ESPL7counter:inst28|comb~8                           ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~12                          ; |Lab1|ESPL7counter:inst28|comb~12                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~16                          ; |Lab1|ESPL7counter:inst28|comb~16                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~17                          ; |Lab1|ESPL7counter:inst28|comb~17                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~21                          ; |Lab1|ESPL7counter:inst28|comb~21                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~22                          ; |Lab1|ESPL7counter:inst28|comb~22                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~26                          ; |Lab1|ESPL7counter:inst28|comb~26                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~27                          ; |Lab1|ESPL7counter:inst28|comb~27                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~28                          ; |Lab1|ESPL7counter:inst28|comb~28                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~32                          ; |Lab1|ESPL7counter:inst28|comb~32                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~33                          ; |Lab1|ESPL7counter:inst28|comb~33                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~34                          ; |Lab1|ESPL7counter:inst28|comb~34                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~38                          ; |Lab1|ESPL7counter:inst28|comb~38                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~39                          ; |Lab1|ESPL7counter:inst28|comb~39                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~40                          ; |Lab1|ESPL7counter:inst28|comb~40                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~41                          ; |Lab1|ESPL7counter:inst28|comb~41                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~45                          ; |Lab1|ESPL7counter:inst28|comb~45                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~46                          ; |Lab1|ESPL7counter:inst28|comb~46                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~47                          ; |Lab1|ESPL7counter:inst28|comb~47                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~48                          ; |Lab1|ESPL7counter:inst28|comb~48                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~52                          ; |Lab1|ESPL7counter:inst28|comb~52                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~53                          ; |Lab1|ESPL7counter:inst28|comb~53                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~54                          ; |Lab1|ESPL7counter:inst28|comb~54                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~55                          ; |Lab1|ESPL7counter:inst28|comb~55                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~56                          ; |Lab1|ESPL7counter:inst28|comb~56                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~60                          ; |Lab1|ESPL7counter:inst28|comb~60                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~61                          ; |Lab1|ESPL7counter:inst28|comb~61                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~62                          ; |Lab1|ESPL7counter:inst28|comb~62                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~63                          ; |Lab1|ESPL7counter:inst28|comb~63                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~64                          ; |Lab1|ESPL7counter:inst28|comb~64                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~68                          ; |Lab1|ESPL7counter:inst28|comb~68                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~69                          ; |Lab1|ESPL7counter:inst28|comb~69                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~70                          ; |Lab1|ESPL7counter:inst28|comb~70                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~71                          ; |Lab1|ESPL7counter:inst28|comb~71                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~72                          ; |Lab1|ESPL7counter:inst28|comb~72                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~73                          ; |Lab1|ESPL7counter:inst28|comb~73                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~77                          ; |Lab1|ESPL7counter:inst28|comb~77                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~78                          ; |Lab1|ESPL7counter:inst28|comb~78                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~79                          ; |Lab1|ESPL7counter:inst28|comb~79                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~80                          ; |Lab1|ESPL7counter:inst28|comb~80                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~81                          ; |Lab1|ESPL7counter:inst28|comb~81                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~82                          ; |Lab1|ESPL7counter:inst28|comb~82                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|int_muxOutput~0       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|int_muxOutput~0       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|int_muxOutput~1       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|int_muxOutput~1       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|int_muxOutput~0       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|int_muxOutput~0       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|int_muxOutput~1       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|int_muxOutput~1       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|int_muxOutput~0       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|int_muxOutput~0       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|int_muxOutput~1       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|int_muxOutput~1       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|int_muxOutput~0       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|int_muxOutput~0       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|int_muxOutput~1       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|int_muxOutput~1       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|int_muxOutput~0       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|int_muxOutput~0       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|int_muxOutput~1       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|int_muxOutput~1       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|int_muxOutput~0       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|int_muxOutput~0       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|int_muxOutput~1       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|int_muxOutput~1       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk0|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk0|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk0|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk0|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|Equal0~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|Equal0~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|Equal1~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|Equal1~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|Equal2~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|Equal2~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|Equal0~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|Equal0~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|Equal1~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|Equal1~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|Equal2~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|Equal2~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|Equal0~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|Equal0~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|Equal1~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|Equal1~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|Equal2~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|Equal2~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|Equal0~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|Equal0~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|Equal1~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|Equal1~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|Equal2~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|Equal2~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|Equal0~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|Equal0~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|Equal1~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|Equal1~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|Equal2~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|Equal2~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|Equal0~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|Equal0~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|Equal1~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|Equal1~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|Equal2~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|Equal2~0              ; out0             ;
++------------------------------------------------------------+------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 0 during simulation.
++--------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 0-Value Coverage                                                                                                                   ;
++------------------------------------------------------------+------------------------------------------------------------+------------------+
+; Node Name                                                  ; Output Port Name                                           ; Output Port Type ;
++------------------------------------------------------------+------------------------------------------------------------+------------------+
+; |Lab1|SignOut                                              ; |Lab1|SignOut                                              ; pin_out          ;
+; |Lab1|Overflow                                             ; |Lab1|Overflow                                             ; pin_out          ;
+; |Lab1|ExponentOut[6]                                       ; |Lab1|ExponentOut[6]                                       ; pin_out          ;
+; |Lab1|ExponentOut[5]                                       ; |Lab1|ExponentOut[5]                                       ; pin_out          ;
+; |Lab1|ExponentOut[4]                                       ; |Lab1|ExponentOut[4]                                       ; pin_out          ;
+; |Lab1|ExponentOut[3]                                       ; |Lab1|ExponentOut[3]                                       ; pin_out          ;
+; |Lab1|ExponentOut[2]                                       ; |Lab1|ExponentOut[2]                                       ; pin_out          ;
+; |Lab1|ExponentOut[1]                                       ; |Lab1|ExponentOut[1]                                       ; pin_out          ;
+; |Lab1|ExponentOut[0]                                       ; |Lab1|ExponentOut[0]                                       ; pin_out          ;
+; |Lab1|GReset                                               ; |Lab1|GReset                                               ; out              ;
+; |Lab1|MantissaA[7]                                         ; |Lab1|MantissaA[7]                                         ; out              ;
+; |Lab1|MantissaA[6]                                         ; |Lab1|MantissaA[6]                                         ; out              ;
+; |Lab1|MantissaA[5]                                         ; |Lab1|MantissaA[5]                                         ; out              ;
+; |Lab1|MantissaA[4]                                         ; |Lab1|MantissaA[4]                                         ; out              ;
+; |Lab1|MantissaA[3]                                         ; |Lab1|MantissaA[3]                                         ; out              ;
+; |Lab1|MantissaA[2]                                         ; |Lab1|MantissaA[2]                                         ; out              ;
+; |Lab1|MantissaA[1]                                         ; |Lab1|MantissaA[1]                                         ; out              ;
+; |Lab1|MantissaA[0]                                         ; |Lab1|MantissaA[0]                                         ; out              ;
+; |Lab1|MantissaB[7]                                         ; |Lab1|MantissaB[7]                                         ; out              ;
+; |Lab1|MantissaB[6]                                         ; |Lab1|MantissaB[6]                                         ; out              ;
+; |Lab1|MantissaB[5]                                         ; |Lab1|MantissaB[5]                                         ; out              ;
+; |Lab1|MantissaB[4]                                         ; |Lab1|MantissaB[4]                                         ; out              ;
+; |Lab1|MantissaB[3]                                         ; |Lab1|MantissaB[3]                                         ; out              ;
+; |Lab1|MantissaB[2]                                         ; |Lab1|MantissaB[2]                                         ; out              ;
+; |Lab1|MantissaB[1]                                         ; |Lab1|MantissaB[1]                                         ; out              ;
+; |Lab1|MantissaB[0]                                         ; |Lab1|MantissaB[0]                                         ; out              ;
+; |Lab1|MantissaOut[7]                                       ; |Lab1|MantissaOut[7]                                       ; pin_out          ;
+; |Lab1|MantissaOut[6]                                       ; |Lab1|MantissaOut[6]                                       ; pin_out          ;
+; |Lab1|MantissaOut[5]                                       ; |Lab1|MantissaOut[5]                                       ; pin_out          ;
+; |Lab1|MantissaOut[4]                                       ; |Lab1|MantissaOut[4]                                       ; pin_out          ;
+; |Lab1|MantissaOut[3]                                       ; |Lab1|MantissaOut[3]                                       ; pin_out          ;
+; |Lab1|MantissaOut[2]                                       ; |Lab1|MantissaOut[2]                                       ; pin_out          ;
+; |Lab1|MantissaOut[1]                                       ; |Lab1|MantissaOut[1]                                       ; pin_out          ;
+; |Lab1|MantissaOut[0]                                       ; |Lab1|MantissaOut[0]                                       ; pin_out          ;
+; |Lab1|inst31                                               ; |Lab1|inst31                                               ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit7|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit7|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit7|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit7|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Cout~0          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Cout~0          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Cout~1          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Cout            ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit6|Cout            ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Cout~0          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Cout~0          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Cout~1          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Cout            ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit5|Cout            ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Cout~0          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Cout~0          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Cout~1          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Cout            ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit4|Cout            ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Cout~0          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Cout~0          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Cout~1          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Cout            ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit3|Cout            ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Cout~0          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Cout~0          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Cout~1          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Cout            ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit2|Cout            ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Sum             ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Sum             ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Cout~0          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Cout~0          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Cout~1          ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Cout            ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit1|Cout            ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit0|Sum~0           ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit0|Sum~0           ; out0             ;
+; |Lab1|fullAdder8_bit:inst22|fullAdder:bit0|Cout~1          ; |Lab1|fullAdder8_bit:inst22|fullAdder:bit0|Cout~1          ; out0             ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d7|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d7|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d6|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d6|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d5|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d5|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d4|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d4|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d3|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d3|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d2|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d2|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d1|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d1|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|enARdFF_2:d0|int_q                   ; |Lab1|LSPL8Reg:inst24|enARdFF_2:d0|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m7|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m7|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m7|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m7|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m7|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m7|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m6|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m6|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m6|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m6|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m6|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m6|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m5|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m5|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m5|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m5|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m5|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m5|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m4|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m4|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m4|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m4|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m4|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m4|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m3|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m3|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m3|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m3|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m3|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m3|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m2|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m2|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m2|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m2|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m2|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m2|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m1|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m1|y~0       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m1|y~1       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m1|y~1       ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m1|y         ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m1|y         ; out0             ;
+; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m0|y~0       ; |Lab1|LSPL8Reg:inst24|MUX2_8bit:mux|MUX2_1bit:m0|y~0       ; out0             ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d7|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d7|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d6|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d6|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d5|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d5|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d4|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d4|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d3|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d3|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d2|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d2|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d1|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d1|int_q                   ; regout           ;
+; |Lab1|RSPL8Reg:inst11|enARdFF_2:d0|int_q                   ; |Lab1|RSPL8Reg:inst11|enARdFF_2:d0|int_q                   ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d7|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d7|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d6|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d6|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d5|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d5|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d4|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d4|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d3|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d3|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d2|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d2|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d1|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d1|int_q                     ; regout           ;
+; |Lab1|LSPL8Reg:inst|enARdFF_2:d0|int_q                     ; |Lab1|LSPL8Reg:inst|enARdFF_2:d0|int_q                     ; regout           ;
+; |Lab1|ControlPath:inst6|stateIn~9                          ; |Lab1|ControlPath:inst6|stateIn~9                          ; out0             ;
+; |Lab1|ControlPath:inst6|enARdFF_2:s10|int_q                ; |Lab1|ControlPath:inst6|enARdFF_2:s10|int_q                ; regout           ;
+; |Lab1|ControlPath:inst6|enARdFF_2:s0|int_q                 ; |Lab1|ControlPath:inst6|enARdFF_2:s0|int_q                 ; regout           ;
+; |Lab1|ESPL7counter:inst28|comb~8                           ; |Lab1|ESPL7counter:inst28|comb~8                           ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~12                          ; |Lab1|ESPL7counter:inst28|comb~12                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~16                          ; |Lab1|ESPL7counter:inst28|comb~16                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~17                          ; |Lab1|ESPL7counter:inst28|comb~17                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~21                          ; |Lab1|ESPL7counter:inst28|comb~21                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~22                          ; |Lab1|ESPL7counter:inst28|comb~22                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~26                          ; |Lab1|ESPL7counter:inst28|comb~26                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~27                          ; |Lab1|ESPL7counter:inst28|comb~27                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~28                          ; |Lab1|ESPL7counter:inst28|comb~28                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~32                          ; |Lab1|ESPL7counter:inst28|comb~32                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~33                          ; |Lab1|ESPL7counter:inst28|comb~33                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~34                          ; |Lab1|ESPL7counter:inst28|comb~34                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~38                          ; |Lab1|ESPL7counter:inst28|comb~38                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~39                          ; |Lab1|ESPL7counter:inst28|comb~39                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~40                          ; |Lab1|ESPL7counter:inst28|comb~40                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~41                          ; |Lab1|ESPL7counter:inst28|comb~41                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~45                          ; |Lab1|ESPL7counter:inst28|comb~45                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~46                          ; |Lab1|ESPL7counter:inst28|comb~46                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~47                          ; |Lab1|ESPL7counter:inst28|comb~47                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~48                          ; |Lab1|ESPL7counter:inst28|comb~48                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~52                          ; |Lab1|ESPL7counter:inst28|comb~52                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~53                          ; |Lab1|ESPL7counter:inst28|comb~53                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~54                          ; |Lab1|ESPL7counter:inst28|comb~54                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~55                          ; |Lab1|ESPL7counter:inst28|comb~55                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~56                          ; |Lab1|ESPL7counter:inst28|comb~56                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~60                          ; |Lab1|ESPL7counter:inst28|comb~60                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~61                          ; |Lab1|ESPL7counter:inst28|comb~61                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~62                          ; |Lab1|ESPL7counter:inst28|comb~62                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~63                          ; |Lab1|ESPL7counter:inst28|comb~63                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~64                          ; |Lab1|ESPL7counter:inst28|comb~64                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~68                          ; |Lab1|ESPL7counter:inst28|comb~68                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~69                          ; |Lab1|ESPL7counter:inst28|comb~69                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~70                          ; |Lab1|ESPL7counter:inst28|comb~70                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~71                          ; |Lab1|ESPL7counter:inst28|comb~71                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~72                          ; |Lab1|ESPL7counter:inst28|comb~72                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~73                          ; |Lab1|ESPL7counter:inst28|comb~73                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~77                          ; |Lab1|ESPL7counter:inst28|comb~77                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~78                          ; |Lab1|ESPL7counter:inst28|comb~78                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~79                          ; |Lab1|ESPL7counter:inst28|comb~79                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~80                          ; |Lab1|ESPL7counter:inst28|comb~80                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~81                          ; |Lab1|ESPL7counter:inst28|comb~81                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|comb~82                          ; |Lab1|ESPL7counter:inst28|comb~82                          ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|int_muxOutput~0       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|int_muxOutput~0       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|int_muxOutput~1       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|int_muxOutput~1       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|int_muxOutput~0       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|int_muxOutput~0       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|int_muxOutput~1       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|int_muxOutput~1       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|int_muxOutput~0       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|int_muxOutput~0       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|int_muxOutput~1       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|int_muxOutput~1       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|int_muxOutput~0       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|int_muxOutput~0       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|int_muxOutput~1       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|int_muxOutput~1       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|int_muxOutput~0       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|int_muxOutput~0       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|int_muxOutput~1       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|int_muxOutput~1       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|int_muxOutput~0       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|int_muxOutput~0       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|int_muxOutput~1       ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|int_muxOutput~1       ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk0|int_muxOutput         ; |Lab1|ESPL7counter:inst28|jkFF_2:jk0|int_muxOutput         ; out              ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk0|dFF_2:dFlipFlop|int_q ; |Lab1|ESPL7counter:inst28|jkFF_2:jk0|dFF_2:dFlipFlop|int_q ; regout           ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|Equal0~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|Equal0~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|Equal1~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|Equal1~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|Equal2~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk6|Equal2~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|Equal0~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|Equal0~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|Equal1~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|Equal1~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|Equal2~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk5|Equal2~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|Equal0~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|Equal0~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|Equal1~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|Equal1~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|Equal2~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk4|Equal2~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|Equal0~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|Equal0~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|Equal1~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|Equal1~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|Equal2~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk3|Equal2~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|Equal0~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|Equal0~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|Equal1~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|Equal1~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|Equal2~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk2|Equal2~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|Equal0~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|Equal0~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|Equal1~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|Equal1~0              ; out0             ;
+; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|Equal2~0              ; |Lab1|ESPL7counter:inst28|jkFF_2:jk1|Equal2~0              ; out0             ;
++------------------------------------------------------------+------------------------------------------------------------+------------------+
+
+
++---------------------+
+; Simulator INI Usage ;
++--------+------------+
+; Option ; Usage      ;
++--------+------------+
+
+
++--------------------+
+; Simulator Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit Simulator
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Wed Feb 11 12:41:28 2026
+Info: Command: quartus_sim --simulation_results_format=VWF Lab1 -c Lab1_qsim
+Info (324025): Using vector source file "H:/ceg3156/Waveform.vwf"
+Info (310003): Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info (310004): Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Info (310002): Simulation partitioned into 1 sub-simulations
+Info (328053): Simulation coverage is       0.49 %
+Info (328052): Number of transitions in simulation is 54
+Info (324045): Vector file Lab1_qsim.sim.vwf is saved in VWF text format. You can compress it into CVWF format in order to reduce file size. For more details please refer to the Quartus II Help.
+Info: Quartus II 64-Bit Simulator was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4477 megabytes
+    Info: Processing ended: Wed Feb 11 12:41:30 2026
+    Info: Elapsed time: 00:00:02
+    Info: Total CPU time (on all processors): 00:00:02
+
+
